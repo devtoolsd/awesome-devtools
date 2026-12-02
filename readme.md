@@ -84,6 +84,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Ansible](https://www.ansible.com/) - Configuration management and automation tool.
 * [DeployHQ](https://www.deployhq.com/) - Modern, web-based deployment platform.
 * [Buildstash](https://buildstash.com/) - Binary and release management platform for built software.
+* [Sandscale](https://sandscale.dev) - Hosted Firecracker microVMs for each coding agent (Claude Code, Codex, Cursor).
 
 ## APIs & Backends
 
