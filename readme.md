@@ -87,6 +87,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ## APIs & Backends
 
+* [IndieAPIs](https://indieapis.com/) - REST API marketplace with one key, a browser playground, and a hosted MCP server for API discovery and calls.
 * [Firebase](https://firebase.google.com/) - Google’s BaaS for realtime apps.
 * [Supabase](https://supabase.com/) - Open-source Firebase alternative.
 * [Hasura](https://hasura.io/) - Instant GraphQL APIs on your data.
