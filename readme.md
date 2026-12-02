@@ -50,6 +50,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Cline](https://github.com/cline/cline) - AI-powered code assistant.
 * [OpenCode](https://opencode.ai/) - AI coding agent built for the terminal.
 * [Kodus](https://kodus.io/) - Open-source AI code-review tool.
+* [GravityBox](https://github.com/Enzoo404/gravitybox) - Open-source (MIT) zero-patch companion for Google Antigravity 2.0 with a live telemetry HUD, local/SSH quota tracking, and SQLite cost analytics.
 
 ## IDEs & Code Editors
 
@@ -162,4 +163,3 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 ---
 
 PRs welcome!
-
