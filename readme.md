@@ -50,6 +50,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Cline](https://github.com/cline/cline) - AI-powered code assistant.
 * [OpenCode](https://opencode.ai/) - AI coding agent built for the terminal.
 * [Kodus](https://kodus.io/) - Open-source AI code-review tool.
+* [Dingtu](https://github.com/guowei-3399/dingtu-client) - Open-source multi-account switcher, isolated multi-instance runner (`CLAUDE_CONFIG_DIR`, `CODEX_HOME`, `--user-data-dir`), and 5h/weekly quota monitor for 17 AI tools.
 
 ## IDEs & Code Editors
 
