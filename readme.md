@@ -99,6 +99,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ## Design & UI Tools
 
+* [Pik](https://actnow.dev/pik) - Native macOS menu bar color picker for sampling pixels, managing palettes, checking contrast, and copying CSS/HEX/RGB/OKLCH codes.
 * [Figma](https://www.figma.com/) - Collaborative interface design tool.
 * [Penpot](https://penpot.app/) - Open-source design and prototyping platform.
 * [Storybook](https://storybook.js.org/) - UI component explorer for frontend teams.
