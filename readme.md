@@ -135,6 +135,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Octotree](https://www.octotree.io/) - GitHub code tree browser extension.
 * [Web Developer](https://github.com/chrispederick/web-developer) - Adds developer tools to your browser.
 * [JSON Viewer](https://jsonviewer.io/) - Format and view JSON in the browser.
+* [Header Switch](https://chromewebstore.google.com/detail/aokpkheeibbilgajiphdipgaihcpiggd) - Edit HTTP request and response headers with switchable profiles, only on sites you allow.
 
 ## Productivity & Misc
 
