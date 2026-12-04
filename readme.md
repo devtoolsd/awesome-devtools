@@ -96,6 +96,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Directus](https://directus.io/) - Real-time data platform and CMS.
 * [Postman](https://www.postman.com/) - All-in-one API platform for building and working with APIs.
 * [Hive Intelligence](https://hiveintelligence.xyz/) - Connect any AI agent to blockchain data through our standardized MCP protocol.
+* [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools with a 30-endpoint API and an MCP server (@500toolbox/mcp) for PDF, image, video, converter, calculator and developer utilities. No signup for the web tools; API uses an API key with a free tier.
 
 ## Design & UI Tools
 
