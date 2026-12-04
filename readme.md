@@ -135,6 +135,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Octotree](https://www.octotree.io/) - GitHub code tree browser extension.
 * [Web Developer](https://github.com/chrispederick/web-developer) - Adds developer tools to your browser.
 * [JSON Viewer](https://jsonviewer.io/) - Format and view JSON in the browser.
+* [FileForge](https://github.com/andronaft/FileForge) - Image, PDF and file tools (crop, compress, HEIC conversion, PDF merge and split, Markdown to PDF) that run in the browser without uploading files.
 
 ## Productivity & Misc
 
