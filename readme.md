@@ -99,6 +99,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ## Design & UI Tools
 
+* [OG Card Studio](https://xbtsc.com/tools/og-card-studio) - Zero-login HTML5 Canvas Open Graph card generator with live X, Discord & LinkedIn embed previews.
 * [Figma](https://www.figma.com/) - Collaborative interface design tool.
 * [Penpot](https://penpot.app/) - Open-source design and prototyping platform.
 * [Storybook](https://storybook.js.org/) - UI component explorer for frontend teams.
