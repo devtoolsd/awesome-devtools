@@ -71,6 +71,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [zx](https://github.com/google/zx) - Tool for writing shell scripts in JavaScript.
 * [ccr](https://github.com/NeverVane/commandchronicles) - Enhanced CLI history manager, project-aware, with sync and encryption.
 * [intelli-shell](https://github.com/lasantosr/intelli-shell) - Manage command templates/snippets with dynamic completions and AI integration.
+* [open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit) - Zero-dependency Node.js CLI for multi-brand white-hat backlink discovery, anchor-risk auditing, and live link verification.
 
 ## DevOps & Infrastructure
 
