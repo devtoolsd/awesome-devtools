@@ -116,6 +116,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [ESLint](https://eslint.org/) - Linting utility for JavaScript and TypeScript.
 * [Prettier](https://prettier.io/) - Opinionated code formatter.
 * [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Continuous inspection of code quality.
+* [Tempmo](https://tempmo.com/) - Free disposable temporary email with a keyless REST API and Remote MCP server for E2E signup and OTP testing.
 
 ## Docs & Knowledge
 
