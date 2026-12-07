@@ -126,6 +126,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Obsidian](https://obsidian.md/) - Markdown-based knowledge base and note-taking tool.
 * [Logseq](https://logseq.com/) - Local-first, plain text knowledge management system.
 * [xyd](https://xyd.dev/) - A new scalable Open Source Docs Framework for future dev powered by LiveSession.
+* [PodLocal](https://github.com/JinghaoZhao/podlocal) - Open-source local-first Podwise alternative with interactive bilingual Web Reader, Ask-Episode RAG, RSS/OPML auto-watch, Docker/Ollama support, and Obsidian/Notion/SRT export.
 
 ## Browser Extensions
 
