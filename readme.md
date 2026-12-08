@@ -98,7 +98,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Hive Intelligence](https://hiveintelligence.xyz/) - Connect any AI agent to blockchain data through our standardized MCP protocol.
 
 ## Design & UI Tools
-[](url)
+-
 * [Figma](https://www.figma.com/) - Collaborative interface design tool.
 * [Penpot](https://penpot.app/) - Open-source design and prototyping platform.
 * [Storybook](https://storybook.js.org/) - UI component explorer for frontend teams.
