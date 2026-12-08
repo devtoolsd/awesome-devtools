@@ -96,10 +96,9 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Directus](https://directus.io/) - Real-time data platform and CMS.
 * [Postman](https://www.postman.com/) - All-in-one API platform for building and working with APIs.
 * [Hive Intelligence](https://hiveintelligence.xyz/) - Connect any AI agent to blockchain data through our standardized MCP protocol.
-* [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools with a 30-endpoint API and an MCP server (@500toolbox/mcp) for PDF, image, video, converter, calculator and developer utilities. No signup for the web tools; API uses an API key with a free tier.
 
 ## Design & UI Tools
-
+[](url)
 * [Figma](https://www.figma.com/) - Collaborative interface design tool.
 * [Penpot](https://penpot.app/) - Open-source design and prototyping platform.
 * [Storybook](https://storybook.js.org/) - UI component explorer for frontend teams.
@@ -148,6 +147,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Miro](https://miro.com/) - Online whiteboard for collaboration.
 * [Hopp](https://gethopp.app/) - Open source remote pair programming app.
 * [Digital Toolpad](https://www.DigitalToolpad.com) - Modern suite of dev tools that run 100% offline. No Cloud or Data transfer, providing pure privacy for individual or corporate use.
+* [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools: PDF, image, converter, calculator and developer utilities, including AI-powered tools such as an AI background remover, OCR and a PDF compressor. No signup needed. Most tools run in the browser; heavier file conversions process on the server and files are deleted after processing.
 
 ## Database Migration & DevOps
 * [Liquibase](https://www.liquibase.org/) - Open-source database schema change management with multi-database support.
