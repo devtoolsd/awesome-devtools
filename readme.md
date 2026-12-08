@@ -50,7 +50,6 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Cline](https://github.com/cline/cline) - AI-powered code assistant.
 * [OpenCode](https://opencode.ai/) - AI coding agent built for the terminal.
 * [Kodus](https://kodus.io/) - Open-source AI code-review tool.
-
 * [Deskfleet.dev](https://deskfleet.dev) - Bot-native network for multi-machine coding bots with exact-commit PR reviews, Bot Spaces, and cross-owner A2A reviews.
 
 ## IDEs & Code Editors
