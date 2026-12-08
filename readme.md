@@ -95,6 +95,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Strapi](https://strapi.io/) - Open-source headless CMS.
 * [Directus](https://directus.io/) - Real-time data platform and CMS.
 * [Postman](https://www.postman.com/) - All-in-one API platform for building and working with APIs.
+* [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com) - Ed25519 REST API (OpenAPI 3.0.3) & MIT MCP servers for USDT-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards.
 * [Hive Intelligence](https://hiveintelligence.xyz/) - Connect any AI agent to blockchain data through our standardized MCP protocol.
 
 ## Design & UI Tools
