@@ -147,6 +147,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Miro](https://miro.com/) - Online whiteboard for collaboration.
 * [Hopp](https://gethopp.app/) - Open source remote pair programming app.
 * [Digital Toolpad](https://www.DigitalToolpad.com) - Modern suite of dev tools that run 100% offline. No Cloud or Data transfer, providing pure privacy for individual or corporate use.
+* [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools: PDF, image, converter, calculator and developer utilities, including AI-powered tools such as an AI background remover, OCR and a PDF compressor. No signup needed. Most tools run in the browser; heavier file conversions process on the server and files are deleted after processing.
 
 ## Database Migration & DevOps
 * [Liquibase](https://www.liquibase.org/) - Open-source database schema change management with multi-database support.
