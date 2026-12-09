@@ -96,6 +96,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Directus](https://directus.io/) - Real-time data platform and CMS.
 * [Postman](https://www.postman.com/) - All-in-one API platform for building and working with APIs.
 * [Hive Intelligence](https://hiveintelligence.xyz/) - Connect any AI agent to blockchain data through our standardized MCP protocol.
+* [oleg-x402-tools](https://x402.fored.id/mcp) - Remote Streamable HTTP MCP server & x402 v2 pay-per-call (Base USDC) suite with 89 deterministic security, DNS/TLS, OpenAPI, IaC, Web3, and supply-chain verification endpoints ([GitHub](https://github.com/foredstudio/oleg-x402-tools)).
 
 ## Design & UI Tools
 
