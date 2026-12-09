@@ -101,6 +101,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 * [Figma](https://www.figma.com/) - Collaborative interface design tool.
 * [Penpot](https://penpot.app/) - Open-source design and prototyping platform.
+* [Mint](https://mint.gg/free-3d-models) - 8,500+ free CC0 3D GLB models, an AI 3D model generator, and a hosted remote [3D MCP server](https://mint.gg/3d-mcp-server) for web developers and AI coding agents.
 * [Storybook](https://storybook.js.org/) - UI component explorer for frontend teams.
 * [Radix UI](https://www.radix-ui.com/) - Primitives for building high-quality UI components.
 * [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework.
