@@ -87,6 +87,8 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ## APIs & Backends
 
+* [OLEG x402 Security & DevTools APIs](https://x402.fored.id) - 250+ pay-per-call Base USDC HTTP 402 APIs and remote MCP server (`https://x402.fored.id/mcp`) for DNS/TLS, HTTP headers, OpenAPI, Dockerfile, and supply-chain audits (plus free 10s web scanner at [fored.id/audit](https://fored.id/audit)).
+
 * [Firebase](https://firebase.google.com/) - Google’s BaaS for realtime apps.
 * [Supabase](https://supabase.com/) - Open-source Firebase alternative.
 * [Hasura](https://hasura.io/) - Instant GraphQL APIs on your data.
