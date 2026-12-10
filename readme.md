@@ -116,7 +116,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [ESLint](https://eslint.org/) - Linting utility for JavaScript and TypeScript.
 * [Prettier](https://prettier.io/) - Opinionated code formatter.
 * [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Continuous inspection of code quality.
-
+* [paprika3d](https://paprika3d.com/) - Headless Chrome visual testing, stepped-clock playtesting, and frame-time profiling CLI & MCP server for Three.js and WebGL pages.
 ## Docs & Knowledge
 
 * [Docusaurus](https://docusaurus.io/) - Easy-to-maintain open-source documentation site generator.
