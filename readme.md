@@ -50,6 +50,8 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Cline](https://github.com/cline/cline) - AI-powered code assistant.
 * [OpenCode](https://opencode.ai/) - AI coding agent built for the terminal.
 * [Kodus](https://kodus.io/) - Open-source AI code-review tool.
+* [Mergehand](https://mergehand.com) - Supervised ticket-to-merge-request workflow and private draft AI code review running on your own Docker or CI pipeline runner.
+
 
 ## IDEs & Code Editors
 
