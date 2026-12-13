@@ -52,7 +52,6 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Kodus](https://kodus.io/) - Open-source AI code-review tool.
 * [Mergehand](https://mergehand.com) - Supervised ticket-to-merge-request workflow and private draft AI code review running on your own Docker or CI pipeline runner.
 
-
 ## IDEs & Code Editors
 
 * [VSCode](https://code.visualstudio.com/) - Popular, extensible open-source editor by Microsoft.
