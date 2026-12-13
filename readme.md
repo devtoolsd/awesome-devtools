@@ -87,6 +87,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ## APIs & Backends
 
+- [Muart API](https://muart.ai/) - Unified pay-as-you-go multimodal AI media API gateway (image, video, speech, 3D) and streamable HTTP remote MCP server (`https://muart.ai/mcp`).
 * [Firebase](https://firebase.google.com/) - Google’s BaaS for realtime apps.
 * [Supabase](https://supabase.com/) - Open-source Firebase alternative.
 * [Hasura](https://hasura.io/) - Instant GraphQL APIs on your data.
