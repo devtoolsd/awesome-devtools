@@ -50,6 +50,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Cline](https://github.com/cline/cline) - AI-powered code assistant.
 * [OpenCode](https://opencode.ai/) - AI coding agent built for the terminal.
 * [Kodus](https://kodus.io/) - Open-source AI code-review tool.
+* [launch-ready](https://golaunchready.com) - Free, open-source pre-launch audit skill with 761 production-readiness checks and a GO / NO-GO verdict. Supports Claude Code, Codex, Cursor, and Antigravity.
 
 ## IDEs & Code Editors
 
