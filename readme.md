@@ -84,6 +84,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Ansible](https://www.ansible.com/) - Configuration management and automation tool.
 * [DeployHQ](https://www.deployhq.com/) - Modern, web-based deployment platform.
 * [Buildstash](https://buildstash.com/) - Binary and release management platform for built software.
+* [OTLP Trace Viewer](https://otlpview.pages.dev/) - Client-side browser visualizer for OpenTelemetry `.pb`, NDJSON, and Jaeger traces without Docker.
 
 ## APIs & Backends
 
