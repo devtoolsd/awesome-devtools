@@ -106,6 +106,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework.
 * [Material UI](https://mui.com/) - React UI framework with Google's Material Design.
 * [Chakra UI](https://chakra-ui.com/) - Modular, accessible component library for React.
+* [Offline GIF Editor](https://offlinegifeditor.com/) - Zero-upload client-side browser GIF studio (Slack/Discord Auto-Fit compression, sprite-sheet atlas export, frame-accurate crop & local background removal).
 
 ## Testing & Quality
 
