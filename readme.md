@@ -102,6 +102,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Figma](https://www.figma.com/) - Collaborative interface design tool.
 * [Penpot](https://penpot.app/) - Open-source design and prototyping platform.
 * [Storybook](https://storybook.js.org/) - UI component explorer for frontend teams.
+* [NENE Video MCP](https://nene.video/cursor-video-mcp) - Remote MCP tool for Cursor and coding agents to generate 60fps HTML UI motion clips and product demos.
 * [Radix UI](https://www.radix-ui.com/) - Primitives for building high-quality UI components.
 * [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework.
 * [Material UI](https://mui.com/) - React UI framework with Google's Material Design.
