@@ -135,6 +135,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Octotree](https://www.octotree.io/) - GitHub code tree browser extension.
 * [Web Developer](https://github.com/chrispederick/web-developer) - Adds developer tools to your browser.
 * [JSON Viewer](https://jsonviewer.io/) - Format and view JSON in the browser.
+* [LaunchFilter](https://launchfilter.com/) - Filter 850+ startup & AI directories by DR, spam score, backlink policy, and badge requirements.
 
 ## Productivity & Misc
 
