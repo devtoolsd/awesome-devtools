@@ -116,6 +116,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [ESLint](https://eslint.org/) - Linting utility for JavaScript and TypeScript.
 * [Prettier](https://prettier.io/) - Opinionated code formatter.
 * [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Continuous inspection of code quality.
+* [DataSimula](https://datasimula.com/) - Free browser-local synthetic data and relational test-fixture generator (SQLite, DuckDB, Parquet, OpenAPI/MSW 2, JSON Schema negative cases) with zero server uploads.
 
 ## Docs & Knowledge
 
