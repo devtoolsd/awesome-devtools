@@ -96,6 +96,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Directus](https://directus.io/) - Real-time data platform and CMS.
 * [Postman](https://www.postman.com/) - All-in-one API platform for building and working with APIs.
 * [Hive Intelligence](https://hiveintelligence.xyz/) - Connect any AI agent to blockchain data through our standardized MCP protocol.
+* [Onyxcine PDF](https://onyxcine.com/pdf) - Serverless HTML, Markdown, and JSON-to-PDF REST API with zero-dependency MIT Node.js SDK, MCP server, and n8n community node.
 
 ## Design & UI Tools
 
