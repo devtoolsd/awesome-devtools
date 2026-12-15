@@ -71,6 +71,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [zx](https://github.com/google/zx) - Tool for writing shell scripts in JavaScript.
 * [ccr](https://github.com/NeverVane/commandchronicles) - Enhanced CLI history manager, project-aware, with sync and encryption.
 * [intelli-shell](https://github.com/lasantosr/intelli-shell) - Manage command templates/snippets with dynamic completions and AI integration.
+* [sdkmate](https://github.com/borenchan/sdkmate) - Cross-platform SDK version manager for 40+ toolchains (Java, Node.js, Python, Go, ...), available as a portable CLI and a native desktop app.
 
 ## DevOps & Infrastructure
 
