@@ -27,6 +27,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 - [Plausible](https://plausible.io/) - Easy to use and privacy-friendly Google Analytics alternative.
 - [Repohistory](https://repohistory.com) - GitHub repo analytics tool without 14 days limit.
 - [umami](https://umami.is/) - Umami is an open source, privacy-focused alternative to Google Analytics.
+- [Vaneform](https://vaneform.com/) - Website traffic intelligence, traffic sources, top countries, and Bulk Traffic API (100 free credits/month).
 
 ## Cloud Platforms
 
