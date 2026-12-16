@@ -84,6 +84,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Ansible](https://www.ansible.com/) - Configuration management and automation tool.
 * [DeployHQ](https://www.deployhq.com/) - Modern, web-based deployment platform.
 * [Buildstash](https://buildstash.com/) - Binary and release management platform for built software.
+* [Gold VM Manager](https://goldvmmanager.com) - Free, open-source macOS VM manager for Apple Silicon: isolated Debian/macOS VM sandboxes for AI coding agents with one-click templates and instant rebuilds.
 
 ## APIs & Backends
 
