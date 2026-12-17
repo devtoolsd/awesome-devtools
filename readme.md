@@ -135,6 +135,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Octotree](https://www.octotree.io/) - GitHub code tree browser extension.
 * [Web Developer](https://github.com/chrispederick/web-developer) - Adds developer tools to your browser.
 * [JSON Viewer](https://jsonviewer.io/) - Format and view JSON in the browser.
+* [PixelVigil](https://chromewebstore.google.com/detail/dhceodkfeegdhghdilmadkjpffjpcagm) - Chrome MV3 Side Panel auditor for GA4, GTM, Consent Mode v2, ad pixels, and gclid survival using activeTab-only permissions.
 
 ## Productivity & Misc
 
