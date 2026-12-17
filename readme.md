@@ -37,6 +37,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Azure](https://azure.microsoft.com/) - Microsoft’s cloud computing platform.
 * [DigitalOcean](https://www.digitalocean.com/) - Developer-friendly cloud for small apps.
 * [Render](https://render.com/) - Unified cloud to build and run apps with ease.
+* [AnyShare](https://anyshare.ai/) - Drop a file, folder, or zip and get a shareable page in seconds. No signup needed to share.
 
 ## AI Coding Tools
 
