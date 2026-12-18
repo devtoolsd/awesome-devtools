@@ -102,6 +102,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Figma](https://www.figma.com/) - Collaborative interface design tool.
 * [Penpot](https://penpot.app/) - Open-source design and prototyping platform.
 * [Storybook](https://storybook.js.org/) - UI component explorer for frontend teams.
+* [Silt](https://silt.app/) - A design tool for React: a visual canvas where your local coding agents edit real components from your codebase and open a GitHub pull request with before and after images.
 * [Radix UI](https://www.radix-ui.com/) - Primitives for building high-quality UI components.
 * [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework.
 * [Material UI](https://mui.com/) - React UI framework with Google's Material Design.
