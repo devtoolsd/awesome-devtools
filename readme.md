@@ -135,7 +135,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Octotree](https://www.octotree.io/) - GitHub code tree browser extension.
 * [Web Developer](https://github.com/chrispederick/web-developer) - Adds developer tools to your browser.
 * [JSON Viewer](https://jsonviewer.io/) - Format and view JSON in the browser.
-* * [Agent Inspecto](https://github.com/dankezo/agent-inspecto) - Open-source browser extension with a local relay and MCP bridge giving AI agents DevTools-grade inspection (network, console, storage, HAR export, screenshots) in your real signed-in Chrome, Edge, or Firefox session for authorized testing.
+* [Agent Inspecto](https://github.com/dankezo/agent-inspecto) - Open-source browser extension with a local relay and MCP bridge giving AI agents DevTools-grade inspection (network, console, storage, HAR export, screenshots) in your real signed-in Chrome, Edge, or Firefox session for authorized testing.
 
 ## Productivity & Misc
 
