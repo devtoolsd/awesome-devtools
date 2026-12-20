@@ -84,6 +84,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Ansible](https://www.ansible.com/) - Configuration management and automation tool.
 * [DeployHQ](https://www.deployhq.com/) - Modern, web-based deployment platform.
 * [Buildstash](https://buildstash.com/) - Binary and release management platform for built software.
+* [FlashIP](https://www.flaship.com/?r=market) - Global proxy network with static residential, static datacenter, rotating residential and mobile IPs in 195+ countries and regions for cross-region QA, monitoring and data collection.
 
 ## APIs & Backends
 
