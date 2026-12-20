@@ -50,6 +50,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Cline](https://github.com/cline/cline) - AI-powered code assistant.
 * [OpenCode](https://opencode.ai/) - AI coding agent built for the terminal.
 * [Kodus](https://kodus.io/) - Open-source AI code-review tool.
+* [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Open-source Android AI coding workstation combining native ARM64 Codex CLI, a no-root isolated virtual display, a BYOK Dot/Muse cloud-computer companion, and bundled self-compiling APK source.
 
 ## IDEs & Code Editors
 
