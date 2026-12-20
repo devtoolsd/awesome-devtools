@@ -147,6 +147,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Miro](https://miro.com/) - Online whiteboard for collaboration.
 * [Hopp](https://gethopp.app/) - Open source remote pair programming app.
 * [Digital Toolpad](https://www.DigitalToolpad.com) - Modern suite of dev tools that run 100% offline. No Cloud or Data transfer, providing pure privacy for individual or corporate use.
+* [Offline DevTools Suite](https://ranxiang116-cmyk.github.io/) - Privacy-first, zero-upload browser utilities and zero-dependency Node.js CLIs for JSON/cURL schema generation, .env secret auditing, Cron scheduling, JWT inspection, and X.509 certificate decoding.
 
 ## Database Migration & DevOps
 * [Liquibase](https://www.liquibase.org/) - Open-source database schema change management with multi-database support.
