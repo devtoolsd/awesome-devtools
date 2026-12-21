@@ -71,6 +71,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [zx](https://github.com/google/zx) - Tool for writing shell scripts in JavaScript.
 * [ccr](https://github.com/NeverVane/commandchronicles) - Enhanced CLI history manager, project-aware, with sync and encryption.
 * [intelli-shell](https://github.com/lasantosr/intelli-shell) - Manage command templates/snippets with dynamic completions and AI integration.
+* [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver) - Compress LLM prompts/context locally, estimate tokens, and track usage budgets so Claude limits last longer.
 
 ## DevOps & Infrastructure
 
