@@ -137,6 +137,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [JSON Viewer](https://jsonviewer.io/) - Format and view JSON in the browser.
 
 ## Productivity & Misc
+- [Image to Excel](https://imagetoexcel.io/) - Browser-based, layout-aware AI OCR tool that converts screenshots, invoices, and scanned PDFs into structured Excel (.xlsx) and CSV tables.
 
 * [Raycast](https://www.raycast.com/) - Mac launcher for dev productivity.
 * [Linear](https://linear.app/) - Issue tracking built for modern teams.
