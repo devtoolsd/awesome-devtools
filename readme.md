@@ -96,6 +96,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Directus](https://directus.io/) - Real-time data platform and CMS.
 * [Postman](https://www.postman.com/) - All-in-one API platform for building and working with APIs.
 * [Hive Intelligence](https://hiveintelligence.xyz/) - Connect any AI agent to blockchain data through our standardized MCP protocol.
+* [Veselo](https://veselo.ai/) - Unified OpenAI- and Anthropic-compatible AI API (205 text, video, image, speech, music, and embedding models) with a remote MCP server, CLI (`npx veselo-ai`), and TypeScript/Go/PHP SDKs.
 
 ## Design & UI Tools
 
