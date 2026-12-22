@@ -25,6 +25,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 ## Analytics Tools
 
 - [Plausible](https://plausible.io/) - Easy to use and privacy-friendly Google Analytics alternative.
+- [BestMCPServers.ai](https://bestmcpservers.ai) - Directory of Model Context Protocol (MCP) servers for Claude, Cursor, and AI coding agents.
 - [Repohistory](https://repohistory.com) - GitHub repo analytics tool without 14 days limit.
 - [umami](https://umami.is/) - Umami is an open source, privacy-focused alternative to Google Analytics.
 
