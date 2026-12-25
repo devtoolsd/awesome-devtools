@@ -96,6 +96,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Directus](https://directus.io/) - Real-time data platform and CMS.
 * [Postman](https://www.postman.com/) - All-in-one API platform for building and working with APIs.
 * [Hive Intelligence](https://hiveintelligence.xyz/) - Connect any AI agent to blockchain data through our standardized MCP protocol.
+* [NyxSynth MCP](https://github.com/NyxSynth/nyxsynth-mcp) - Zero-dependency Python 3.12 MCP server and HTTP 402 machine-economy SDK with crash-safe SQLite WAL spend limits and a kill-switch (`pip install nyxsynth-mcp`).
 
 ## Design & UI Tools
 
