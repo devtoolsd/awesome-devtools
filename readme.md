@@ -62,6 +62,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ## CLIs & Terminal Tools
 
+* [chiri](https://mcandre.github.io/chiri/) - Crossplatform software installer generation.
 * [Fig](https://fig.io/) - Autocomplete and UI enhancements for your terminal.
 * [Warp](https://www.warp.dev/) - Modern, Rust-based terminal with AI commands.
 * [tldr](https://tldr.sh/) - Simplified man pages for command-line tools.
