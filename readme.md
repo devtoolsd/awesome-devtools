@@ -135,6 +135,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Octotree](https://www.octotree.io/) - GitHub code tree browser extension.
 * [Web Developer](https://github.com/chrispederick/web-developer) - Adds developer tools to your browser.
 * [JSON Viewer](https://jsonviewer.io/) - Format and view JSON in the browser.
+- [JSON Viewer](https://neocortexai.in/json-viewer) - Privacy-first Chrome extension to format, validate, search, and tree-view JSON responses locally in the browser.
 
 ## Productivity & Misc
 
