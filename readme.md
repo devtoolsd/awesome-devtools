@@ -2,6 +2,7 @@
 
 > A curated list of awesome developer tools and services — from cloud platforms and IDEs to AI-powered coding assistants and productivity utilities.
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
 Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ## Table of Contents
