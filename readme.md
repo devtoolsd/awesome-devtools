@@ -158,6 +158,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 ### Related Lists
 
 - [Awesome AI Coding Tools  ](https://github.com/tokyo-dal/awesome-ai-coding-tools) - A curated list of AI-powered coding tools
+- [FreeQuota](https://freequota.pages.dev/) - Directory of 628 AI and developer services with verified free tiers (462 free), limits, card requirements and expiry, re-checked daily against official sources
 
 ---
 
