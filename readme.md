@@ -87,6 +87,8 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ## APIs & Backends
 
+* [Shuka Price](https://shukaplanet.com/) - AI subscription price comparison with a free read-only MCP endpoint (no API key) for agents to query ChatGPT Plus, Claude Pro and Gemini prices with sources.
+
 * [Firebase](https://firebase.google.com/) - Google’s BaaS for realtime apps.
 * [Supabase](https://supabase.com/) - Open-source Firebase alternative.
 * [Hasura](https://hasura.io/) - Instant GraphQL APIs on your data.
