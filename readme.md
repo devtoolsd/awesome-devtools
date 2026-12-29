@@ -37,6 +37,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Azure](https://azure.microsoft.com/) - Microsoft’s cloud computing platform.
 * [DigitalOcean](https://www.digitalocean.com/) - Developer-friendly cloud for small apps.
 * [Render](https://render.com/) - Unified cloud to build and run apps with ease.
+* [NoctHost Cloud](https://nocthost.com/nocthost-cloud) - European NVMe KVM cloud platform with transparent pricing, public GPU pricing API, and MIT-licensed Go SDK and MCP server.
 
 ## AI Coding Tools
 
