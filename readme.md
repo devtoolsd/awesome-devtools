@@ -147,6 +147,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Miro](https://miro.com/) - Online whiteboard for collaboration.
 * [Hopp](https://gethopp.app/) - Open source remote pair programming app.
 * [Digital Toolpad](https://www.DigitalToolpad.com) - Modern suite of dev tools that run 100% offline. No Cloud or Data transfer, providing pure privacy for individual or corporate use.
+* [Amazon EU/UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=awesome_devtools_20261229) - Browser-local Chrome extension ([Chrome Web Store](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=awesome_devtools_20261229)) and zero-dependency CLI preflight ([v1.1.4 Release](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4)) that audits Amazon EU/UK Seller Central VAT invoices, E-Rechnung §14 UStG compliance, and exports accounting-ready PDF ZIP bundles 100% locally with zero server upload.
 
 ## Database Migration & DevOps
 * [Liquibase](https://www.liquibase.org/) - Open-source database schema change management with multi-database support.
