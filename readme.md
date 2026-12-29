@@ -95,6 +95,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Strapi](https://strapi.io/) - Open-source headless CMS.
 * [Directus](https://directus.io/) - Real-time data platform and CMS.
 * [Postman](https://www.postman.com/) - All-in-one API platform for building and working with APIs.
+* [ProxyLens](https://github.com/robs12134/proxylens) - Open-source multi-protocol HTTP/HTTPS/WebSocket/gRPC/MQTT debugging proxy with Live Web Inspector, Map Local mocking, CLI, and 32 MCP tools.
 * [Hive Intelligence](https://hiveintelligence.xyz/) - Connect any AI agent to blockchain data through our standardized MCP protocol.
 
 ## Design & UI Tools
