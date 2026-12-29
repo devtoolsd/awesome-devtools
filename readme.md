@@ -135,6 +135,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Octotree](https://www.octotree.io/) - GitHub code tree browser extension.
 * [Web Developer](https://github.com/chrispederick/web-developer) - Adds developer tools to your browser.
 * [JSON Viewer](https://jsonviewer.io/) - Format and view JSON in the browser.
+* [Coupang Receipt & Expense Reconciler](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb) - Browser-local Chrome extension that reconciles Coupang orders and split-shipment receipts into Excel/CSV for Korean VAT filing.
 
 ## Productivity & Misc
 
