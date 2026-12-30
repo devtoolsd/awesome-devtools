@@ -129,6 +129,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ## Browser Extensions
 
+* [ACRDraft](https://acrdraft.crisplo.com/) - Local-first Chrome & Edge extension for WCAG 2.1 A/AA accessibility auditing behind login walls with bundled axe-core and manual checklists.
 * [React Developer Tools](https://github.com/facebook/react-devtools) - Inspect React component hierarchies.
 * [Redux DevTools](https://github.com/reduxjs/redux-devtools) - Time-traveling debugger for Redux.
 * [Wappalyzer](https://www.wappalyzer.com/) - Identify technologies used on websites.
