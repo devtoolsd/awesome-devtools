@@ -84,6 +84,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Ansible](https://www.ansible.com/) - Configuration management and automation tool.
 * [DeployHQ](https://www.deployhq.com/) - Modern, web-based deployment platform.
 * [Buildstash](https://buildstash.com/) - Binary and release management platform for built software.
+* [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js read-only server inspection UI for live logs, listening ports, processes, resource usage, and SQLite files.
 
 ## APIs & Backends
 
