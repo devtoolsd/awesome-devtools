@@ -106,6 +106,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework.
 * [Material UI](https://mui.com/) - React UI framework with Google's Material Design.
 * [Chakra UI](https://chakra-ui.com/) - Modular, accessible component library for React.
+* [APEXER Free Preflight Tools](https://apexerai.com/en/free-tools) - 7 free, zero-login client-side browser utilities for inspecting white backgrounds, batch white-padding with ZIP export, slicing tall images, auditing transparent PNG edges & XMP/ICC metadata, and checking 9:16 video safe zones.
 
 ## Testing & Quality
 
