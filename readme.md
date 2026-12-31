@@ -72,6 +72,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [ccr](https://github.com/NeverVane/commandchronicles) - Enhanced CLI history manager, project-aware, with sync and encryption.
 * [intelli-shell](https://github.com/lasantosr/intelli-shell) - Manage command templates/snippets with dynamic completions and AI integration.
 
+* [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 ## DevOps & Infrastructure
 
 * [Docker](https://www.docker.com/) - Container platform for building and running apps.
