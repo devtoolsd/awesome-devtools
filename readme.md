@@ -71,6 +71,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [zx](https://github.com/google/zx) - Tool for writing shell scripts in JavaScript.
 * [ccr](https://github.com/NeverVane/commandchronicles) - Enhanced CLI history manager, project-aware, with sync and encryption.
 * [intelli-shell](https://github.com/lasantosr/intelli-shell) - Manage command templates/snippets with dynamic completions and AI integration.
+* [aheno](https://github.com/farilyaz/ahenobarbus) - Load balancer for AI agents on macOS: slows or pauses heavy Claude Code sessions and builds so the Mac stays responsive.
 
 ## DevOps & Infrastructure
 
