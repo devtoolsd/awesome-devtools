@@ -116,6 +116,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [ESLint](https://eslint.org/) - Linting utility for JavaScript and TypeScript.
 * [Prettier](https://prettier.io/) - Opinionated code formatter.
 * [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Continuous inspection of code quality.
+* [TraceDiff](https://github.com/windsup516/TraceDiff) - Compare two local program runs to inspect execution paths, field-level I/O, timing changes and whether Python edits were actually hit.
 
 ## Docs & Knowledge
 
