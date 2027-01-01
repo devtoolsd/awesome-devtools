@@ -50,6 +50,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Cline](https://github.com/cline/cline) - AI-powered code assistant.
 * [OpenCode](https://opencode.ai/) - AI coding agent built for the terminal.
 * [Kodus](https://kodus.io/) - Open-source AI code-review tool.
+* [The Skill Project](https://theskillproject.com) - Top AI skills, tools and workflows for your use case from 514k skills; MCP lets your AI choose the best skill itself.
 
 ## IDEs & Code Editors
 
