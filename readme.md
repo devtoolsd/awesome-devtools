@@ -71,6 +71,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [zx](https://github.com/google/zx) - Tool for writing shell scripts in JavaScript.
 * [ccr](https://github.com/NeverVane/commandchronicles) - Enhanced CLI history manager, project-aware, with sync and encryption.
 * [intelli-shell](https://github.com/lasantosr/intelli-shell) - Manage command templates/snippets with dynamic completions and AI integration.
+* [robux-tax-and-devex-math](https://www.npmjs.com/package/robux-tax-and-devex-math) - Zero-dependency MIT CLI & library (npm/[PyPI](https://pypi.org/project/robux-tax-and-devex-math/)) for exact Roblox 30% Marketplace fee, +25% web Gift Card bonus, and 2027 DevEx integer math.
 
 ## DevOps & Infrastructure
 
