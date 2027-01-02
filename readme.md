@@ -147,6 +147,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Miro](https://miro.com/) - Online whiteboard for collaboration.
 * [Hopp](https://gethopp.app/) - Open source remote pair programming app.
 * [Digital Toolpad](https://www.DigitalToolpad.com) - Modern suite of dev tools that run 100% offline. No Cloud or Data transfer, providing pure privacy for individual or corporate use.
+* [FineDot](https://finedot.app/) - Native Apple Silicon Mac-to-Mac remote desktop (macOS 15+) with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, selectable native IME, and direct end-to-end encrypted LAN/Tailscale sessions with no cloud relay.
 
 ## Database Migration & DevOps
 * [Liquibase](https://www.liquibase.org/) - Open-source database schema change management with multi-database support.
